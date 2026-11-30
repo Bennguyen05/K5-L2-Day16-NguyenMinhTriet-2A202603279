@@ -1,6 +1,10 @@
 # Day 16 · Đề A · Tìm thêm ảnh có người nhỏ bị bỏ sót
 
-**Nhóm 2A202603279**: Nguyễn Minh Triết, Đào Bình An, Nguyễn Hồ Bắc, Phạm Đình Lực
+**Nhóm 2A202603279**: 
+- Nguyễn Minh Triết (2A202603279)
+- Đào Bình An (2A202603264)
+- Nguyễn Hồ Bắc (2A202603351)
+- Phạm Đình Lực (2A202603287)
 
 **Kết quả chính:** với cùng kho 84 ảnh và cùng K = 12, chọn ngẫu nhiên tìm được **0/12** ảnh có lỗi mục tiêu. Cách của nhóm tìm được **8/12** ảnh. Chênh lệch là **+66,7 điểm phần trăm**. Vì đối chứng bằng 0, nhóm chỉ báo chênh lệch, không báo tỉ lệ gấp bao nhiêu lần.
 
