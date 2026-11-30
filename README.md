@@ -1,6 +1,6 @@
 # Day 16 · Đề A · Tìm thêm ảnh có người nhỏ bị bỏ sót
 
-**Nhóm 2A202603279**: 
+**Nhóm Cuoilop**: 
 - Nguyễn Minh Triết (2A202603279)
 - Đào Bình An (2A202603264)
 - Nguyễn Hồ Bắc (2A202603351)
