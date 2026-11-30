@@ -1,0 +1,32 @@
+{
+  "k": 12,
+  "pool_size": 84,
+  "pool_images_with_target_failure": 9,
+  "baseline": {
+    "hits": 0,
+    "k": 12,
+    "rate": 0.0
+  },
+  "proposed": {
+    "hits": 8,
+    "k": 12,
+    "rate": 0.6667
+  },
+  "diff_percentage_points": 66.7,
+  "random_10000_seeds": {
+    "mean_hits": 1.27,
+    "min": 0,
+    "max": 6,
+    "share_seeds_reaching_proposed": 0.0
+  },
+  "upper_bound_hits": 9,
+  "missed_small_persons_found": {
+    "baseline": 0,
+    "proposed": 28
+  },
+  "config": {
+    "small_h_px": 32,
+    "conf": 0.3,
+    "iou": 0.5
+  }
+}

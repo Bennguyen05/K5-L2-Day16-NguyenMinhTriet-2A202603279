@@ -1,0 +1,22 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "2A202603279",
+  "track": "A",
+  "status": "completed",
+  "protocol": {
+    "pool": "coco128-pool-v1 (84 ảnh COCO128 có sha1(image_id) % 4 != 0)",
+    "evaluation_unit": "image",
+    "baseline": {
+      "name": "Lấy mẫu ngẫu nhiên từ pool (random.Random(16).sample)",
+      "seed": 16
+    },
+    "proposed": {
+      "name": "Xếp hạng theo số khung person nhỏ (cao < 48 px) có điểm tin cậy 0,05–0,30 của YOLOX-S; không dùng nhãn",
+      "seed": null
+    },
+    "split_rule": "Chia tất định theo ảnh (mỗi ảnh COCO là một ảnh Flickr riêng, coi là một cảnh): sha1(image_id) % 4 == 0 -> dev (44 ảnh, dùng để chỉnh phương pháp), còn lại -> pool (84 ảnh). Không ảnh nào thuộc cả hai.",
+    "verification_rule": "Khóa danh sách bằng sha256 trước khi mở nhãn. Detector YOLOX-S ONNX 0.1.1rc0, đầu vào 640, NMS 0,45. Dự đoán conf >= 0,30 được ghép tham lam theo điểm với nhãn person của COCO nếu IoU >= 0,50. Ảnh đạt khi có ít nhất một nhãn person nhỏ không được ghép.",
+    "k": 12,
+    "target_failure": "Ảnh có ít nhất một người (nhãn COCO lớp person) có chiều cao khung < 32 px trên ảnh gốc mà YOLOX-S không phát hiện được ở ngưỡng tin cậy 0,30 và IoU 0,50."
+  }
+}
